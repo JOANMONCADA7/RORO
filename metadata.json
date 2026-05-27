@@ -1,0 +1,6 @@
+{
+  "name": "Pirona Cut Barbería Premium",
+  "description": "Tienda virtual de productos masculinos premium y cursos de barbería personalizados para Pirona Cut, con reservas y compras directas por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

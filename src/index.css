@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cinzel: "Cinzel", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-playball: "Playball", cursive;
+  --color-gold: #d4af37;
+  --color-gold-light: #f3e5ab;
+  --color-gold-dark: #aa841c;
+}
+
+body {
+  font-family: var(--font-montserrat);
+}
+
+.font-cinzel {
+  font-family: var(--font-cinzel);
+}
+
+.font-playball {
+  font-family: var(--font-playball);
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat);
+}
